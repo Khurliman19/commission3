@@ -40,4 +40,5 @@ func main() {
 	}
 
 	printProduct(product)
+	// fix pr
 }
